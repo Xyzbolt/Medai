@@ -2,7 +2,8 @@
 
 A chat-first personal health companion for Android. Log meals, sleep, water, habits and reminders by talking to an assistant.
 
-MedAI does not ship with an AI key. On first launch you provide your own Gemini API key, and the app saves it privately on your device.
+![Flutter](https://img.shields.io/badge/Flutter-181717?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-181717?style=flat-square&logo=dart&logoColor=white)
 
 ## Features
 

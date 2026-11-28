@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- No splash image. The window opens directly on the app's background
+         colour so the Flutter UI appears immediately. -->
+    <item android:drawable="@color/launch_background" />
+</layer-list>

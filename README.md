@@ -23,7 +23,7 @@ A chat-first personal health companion for Android. Log meals, sleep, water, hab
 ## Getting started
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Xyzbolt/Medai
 cd medai
 flutter pub get
 flutter run
